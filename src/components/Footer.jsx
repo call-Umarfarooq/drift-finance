@@ -86,6 +86,12 @@ const Footer = () => {
                 >
                   Privacy Policy
                 </Link>
+                <Link
+                  href="/licensing"
+                  className="text-white text-[10px] lg:text-sm font-normal font-inter hover:opacity-80 transition-opacity leading-4"
+                >
+                  Licensing
+                </Link>
               </div>
             </div>
 
@@ -233,12 +239,19 @@ const Footer = () => {
                 >
                   Terms & conditions
                 </Link>
-                <a
+                 <Link
+                  href="/licensing"
+                  className="text-white text-[10px] lg:text-sm font-normal font-inter hover:opacity-80 transition-opacity leading-4"
+                >
+                  Licensing
+                </Link>
+                 <Link
                   href="/#faq"
-                  className="text-white text-sm font-normal font-inter hover:opacity-80 transition-opacity"
+                  className="text-white text-[10px] lg:text-sm font-normal font-inter hover:opacity-80 transition-opacity leading-4"
                 >
                   FAQ
-                </a>
+                </Link>
+            
               </div>
             </div>
           </div>
