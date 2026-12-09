@@ -25,7 +25,7 @@ const OurStory = () => {
 
         {/* Right Image */}
         <div className="w-full lg:w-1/2 flex justify-center lg:justify-end mt-4 lg:mt-0">
-          <img className="w-full max-w-[384px] lg:max-w-[690px] h-[320px] lg:h-[700px] object-cover rounded-3xl" src="/asstes/about-us.png" alt="About Us Team" />
+          <img className="w-full max-w-[384px] lg:max-w-[690px] h-[320px] lg:h-[700px] object-cover rounded-3xl" src="/assets/about-us.png" alt="About Us Team" />
         </div>
 
       </div>

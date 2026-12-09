@@ -2,7 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 const guides = [
   {
-    icon: '/asstes/essentials/Vector-3.svg',
+    icon: '/assets/essentials/Vector-3.svg',
     title: 'What is a mortgage — really?',
     description: "A mortgage has moving parts that affect your budget for decades. Here's what every borrower should understand before applying.",
     bullets: [
@@ -13,7 +13,7 @@ const guides = [
     ],
   },
   {
-    icon: '/asstes/essentials/Vector-1.svg',
+    icon: '/assets/essentials/Vector-1.svg',
     title: 'First-time buyer? Start here.',
     description: 'The homebuying process has more steps than most expect — and more room for costly mistakes. This guide walks you through it all.',
     bullets: [
@@ -24,7 +24,7 @@ const guides = [
     ],
   },
   {
-    icon: '/asstes/essentials/Vector.svg',
+    icon: '/assets/essentials/Vector.svg',
     title: "Should you refinance? Here's how to know.",
     description: 'Refinancing can save you thousands — or cost more than you expect if the timing is wrong. Learn how to calculate your break-even point.',
     bullets: [
@@ -37,7 +37,7 @@ const guides = [
 ];
 
 const BulletIcon = () => (
-  <img src="/asstes/essentials/checkmark-circle-02.svg" alt="bullet" className="w-2 lg:w-4 h-2 lg:h-4 flex-shrink-0" />
+  <img src="/assets/essentials/checkmark-circle-02.svg" alt="bullet" className="w-2 lg:w-4 h-2 lg:h-4 flex-shrink-0" />
 );
 
 const FeaturedGuides = () => {
