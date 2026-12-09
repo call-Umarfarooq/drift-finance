@@ -4,7 +4,7 @@ import Link from 'next/link';
 
 const Hero = () => {
   return (
-    <section className="w-full relative overflow-hidden bg-cover rounded-b-3xl bg-center bg-no-repeat flex justify-center bg-[url('/mobilelogo/Hero-bg.png')] lg:bg-[url('/asstes/hero%20section.png')]">
+    <section className="w-full relative overflow-hidden bg-cover rounded-b-3xl bg-center bg-no-repeat flex justify-center bg-[url('/mobilelogo/Hero-bg.png')] lg:bg-[url('/assets/hero%20section.png')]">
       <div className="w-full max-w-[1360px] mx-auto">
         <Header />
         
@@ -84,8 +84,8 @@ const Hero = () => {
           <div className="w-full lg:w-1/2 flex justify-center lg:justify-end z-10">
             <img
               className="w-full max-w-[372px] lg:max-w-[670px] h-auto object-cover rounded-3xl shadow-lg"
-              src="/asstes/hero-right-side.png"
-              alt="Couple getting keys to their new home"
+              src="/assets/hero-right-side.png"
+              alt=" getting keys to their new home"
             />
           </div>
 

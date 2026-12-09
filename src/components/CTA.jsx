@@ -7,7 +7,7 @@ const CTA = () => {
       <div 
         className="w-full h-[320px] lg:h-[631px] relative overflow-hidden flex flex-col justify-center items-center"
         style={{
-          backgroundImage: "url('/asstes/martgage.png')",
+          backgroundImage: "url('/assets/martgage.png')",
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}

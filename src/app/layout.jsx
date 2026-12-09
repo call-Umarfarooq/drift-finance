@@ -29,6 +29,7 @@ export const metadata = {
     template: "%s | Drift Financial",
   },
   description: "Empowering your financial future with tailored loan options, professional mortgage calculation, finance education, and expert financial services.",
+  metadataBase: new URL('https://www.driftfinancial.com'),
 };
 
 export default function RootLayout({ children }) {

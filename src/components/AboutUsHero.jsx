@@ -8,7 +8,7 @@ const AboutUsHero = () => {
       {/* ── Hero Section ── */}
       <section
         className="w-full bg-P1-Navy flex justify-center rounded-b-3xl"
-        style={{ backgroundImage: "url('/asstes/about-us-bg.svg')", backgroundSize: 'cover', backgroundPosition: 'center' }}
+        style={{ backgroundImage: "url('/assets/about-us-bg.svg')", backgroundSize: 'cover', backgroundPosition: 'center' }}
       >
         <div className="w-full max-w-[1360px] mx-auto">
           <Header darkMode />
@@ -57,7 +57,7 @@ const AboutUsHero = () => {
             {/* Hero image */}
             <img
               className="w-full h-[320px] lg:h-[700px] object-cover rounded-3xl -mb-[160px] lg:-mb-[350px] relative z-10 "
-              src="/asstes/about-us-at-top-hero.png"
+              src="/assets/about-us-at-top-hero.png"
               alt="Drift Financial — Modern Home"
             />
           </div>

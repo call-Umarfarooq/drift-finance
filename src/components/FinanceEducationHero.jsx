@@ -6,7 +6,7 @@ const FinanceEducationHero = () => {
   return (
     <section
       className="w-full relative overflow-hidden bg-white lg:bg-cover rounded-b-3xl bg-center bg-no-repeat flex justify-center"
-      style={{ backgroundImage: "url('/asstes/hero%20section.png')", backgroundSize: 'cover' }}
+      style={{ backgroundImage: "url('/assets/hero%20section.png')", backgroundSize: 'cover' }}
     >
       {/* Mobile background override (light color as seen in screenshot) */}
       <div className="absolute inset-0 bg-[#FDF8F6] lg:hidden" />
@@ -77,7 +77,7 @@ const FinanceEducationHero = () => {
           <div className="w-full lg:w-1/2 flex justify-center lg:justify-end z-10 px-4 lg:px-0 mt-4 lg:mt-0">
             <img
               className="w-full lg:max-w-[670px] h-auto object-cover rounded-[32px] shadow-2xl"
-              src="/asstes/educational.png"
+              src="/assets/educational.png"
               alt="Mortgage consultation meeting"
             />
           </div>

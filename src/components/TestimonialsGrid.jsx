@@ -9,19 +9,19 @@ const TestimonialsGrid = () => {
   }, []);
 
   const images = [
-    "/asstes/resuilt/image.png",
-    "/asstes/resuilt/image-1.png",
-    "/asstes/resuilt/image-2.png",
-    "/asstes/resuilt/image-3.png",
-    "/asstes/resuilt/image-4.png",
-    "/asstes/resuilt/image-5.png",
-    "/asstes/resuilt/image-6.png",
-    "/asstes/resuilt/image-7.png",
-    "/asstes/resuilt/image-8.png",
-    "/asstes/resuilt/image-9.png",
-    "/asstes/resuilt/image-10.png",
-    "/asstes/resuilt/image-11.png",
-    "/asstes/resuilt/image-12.png"
+    "/assets/resuilt/image.png",
+    "/assets/resuilt/image-1.png",
+    "/assets/resuilt/image-2.png",
+    "/assets/resuilt/image-3.png",
+    "/assets/resuilt/image-4.png",
+    "/assets/resuilt/image-5.png",
+    "/assets/resuilt/image-6.png",
+    "/assets/resuilt/image-7.png",
+    "/assets/resuilt/image-8.png",
+    "/assets/resuilt/image-9.png",
+    "/assets/resuilt/image-10.png",
+    "/assets/resuilt/image-11.png",
+    "/assets/resuilt/image-12.png"
   ];
 
   let imgIdx = 0;

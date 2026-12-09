@@ -9,7 +9,7 @@ const DSCRLoanContent = () => {
         <div className="w-full lg:hidden mb-10">
           <div className="w-full relative rounded-[32px] overflow-hidden">
             <img
-              src="/asstes/ba474f61bc599ba467dc585ad79658e79601976c.png"
+              src="/assets/ba474f61bc599ba467dc585ad79658e79601976c.png"
               alt="DSCR Loan Home"
               className="w-full h-auto object-fill rounded-[32px]"
             />
@@ -85,7 +85,7 @@ const DSCRLoanContent = () => {
             {/* Desktop Image */}
             <div className="hidden lg:block w-full relative rounded-[40px] overflow-hidden ">
               <img
-                src="/asstes/ba474f61bc599ba467dc585ad79658e79601976c.png"
+                src="/assets/ba474f61bc599ba467dc585ad79658e79601976c.png"
                 alt="DSCR Loan Home"
                 className="w-full h-[640px] object-fill rounded-[40px]"
               />

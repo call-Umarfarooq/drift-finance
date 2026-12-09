@@ -60,7 +60,7 @@ const ContactUs = () => {
                 className="w-8 h-8 rounded-full bg-P2-Gold flex justify-center items-center hover:bg-opacity-90 transition-colors"
               >
                 <img
-                  src="/asstes/facebook.svg"
+                  src="/assets/facebook.svg"
                   alt="Facebook"
                   className="w-4 h-4 brightness-0 invert"
                 />
@@ -93,7 +93,7 @@ const ContactUs = () => {
                 className="w-8 h-8 rounded-full bg-P2-Gold flex justify-center items-center hover:bg-opacity-90 transition-colors"
               >
                 <img
-                  src="/asstes/linkdin.svg"
+                  src="/assets/linkdin.svg"
                   alt="LinkedIn"
                   className="w-4 h-4 brightness-0 invert"
                 />
