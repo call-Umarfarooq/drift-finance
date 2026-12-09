@@ -13,7 +13,7 @@ const Footer = () => {
           <div className="w-full lg:max-w-[340px] flex flex-col gap-4 lg:gap-6">
             <Link href="/">
               <img
-                src="/asstes/footer-icon.svg"
+                src="/assets/footer-icon.svg"
                 alt="Drift Financial"
                 className="w-20 lg:w-48 cursor-pointer"
               />
@@ -51,7 +51,7 @@ const Footer = () => {
                   Services
                 </Link>
                 <Link
-                  href="/finanace-education"
+                  href="/finance-education"
                   className="text-white text-[10px] lg:text-sm font-normal font-inter hover:opacity-80 transition-opacity leading-4"
                 >
                   Educational
@@ -172,7 +172,7 @@ const Footer = () => {
                   className="w-4 h-4 lg:w-8 lg:h-8 rounded-full bg-P2-Gold flex justify-center items-center hover:bg-opacity-90 transition-colors"
                 >
                   <img
-                    src="/asstes/facebook.svg"
+                    src="/assets/facebook.svg"
                     alt="Facebook"
                     className="w-2 h-2 lg:w-4 lg:h-4 brightness-0 invert"
                   />
@@ -213,7 +213,7 @@ const Footer = () => {
                   className="w-4 h-4 lg:w-8 lg:h-8 rounded-full bg-P2-Gold flex justify-center items-center hover:bg-opacity-90 transition-colors"
                 >
                   <img
-                    src="/asstes/linkdin.svg"
+                    src="/assets/linkdin.svg"
                     alt="LinkedIn"
                     className="w-2 h-2 lg:w-4 lg:h-4 brightness-0 invert"
                   />

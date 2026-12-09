@@ -323,7 +323,7 @@ export default function MortgageCalculatorPage() {
 
           {/* PRINT ONLY HEADER */}
           <div className="hidden print:flex flex-col gap-2 border-b border-neutral-200 pb-4 mb-4">
-            <img src="/asstes/logo.svg" alt="Drift Financial" className="h-12 w-auto object-contain self-start" />
+            <img src="/assets/logo.svg" alt="Drift Financial" className="h-12 w-auto object-contain self-start" />
             <h1 className="text-P1-Navy text-2xl font-bold">Mortgage Amortization Schedule</h1>
             <p className="text-neutral-600 text-xs">Generated via Drift Financial Mortgage Calculator tool.</p>
           </div>

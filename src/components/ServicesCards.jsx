@@ -7,19 +7,19 @@ const ServicesCards = ({ className }) => {
       title: "Buy a Home",
       link: "Https://driftfinancial.my1003app.com/998868/register",
       description: "Turn your dream of homeownership into reality with flexible mortgage options, competitive rates, and guidance every step of the way.",
-      icon: <img src="/asstes/serveice-icon1.svg" alt="Buy a Home" className="w-16 h-16 lg:w-24 lg:h-24 object-contain" />
+      icon: <img src="/assets/serveice-icon1.svg" alt="Buy a Home" className="w-16 h-16 lg:w-24 lg:h-24 object-contain" />
     },
     {
       title: "Refinance Your Loan",
       link: "Https://driftfinancial.my1003app.com/998868/register",
       description: "Reduce your monthly payments, secure a better interest rate, or adjust your loan terms to fit your current financial goals.",
-      icon: <img src="/asstes/servise-icon2.svg" alt="Refinance Your Loan" className="w-16 h-16 lg:w-24 lg:h-24 object-contain" />
+      icon: <img src="/assets/servise-icon2.svg" alt="Refinance Your Loan" className="w-16 h-16 lg:w-24 lg:h-24 object-contain" />
     },
     {
       title: "Access Your Home Equity",
       link: "Https://driftfinancial.my1003app.com/998868/register",
       description: "Unlock the value of your property to fund renovations, investments, or major expenses, without selling your home.",
-      icon: <img src="/asstes/service-icon3.svg" alt="Access Your Home Equity" className="w-16 h-16 lg:w-24 lg:h-24 object-contain" />
+      icon: <img src="/assets/service-icon3.svg" alt="Access Your Home Equity" className="w-16 h-16 lg:w-24 lg:h-24 object-contain" />
     }
   ];
 
