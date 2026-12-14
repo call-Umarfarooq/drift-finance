@@ -1,4 +1,5 @@
 import React from 'react';
+import Script from 'next/script';
 
 const HelocContent = () => {
   return (
@@ -91,38 +92,28 @@ const HelocContent = () => {
              
             </div>
 
-            {/* Contact Form */}
-            <div className="w-full lg:max-w-[580px] flex flex-col gap-6 lg:gap-10">
-              
-              {/* Name */}
-              <div className="w-full flex flex-col gap-1.5 lg:gap-10">
-                <div className="text-P1-Navy text-[10px] lg:text-base font-normal font-inter leading-6">Name</div>
-                <div className="w-full h-[1px] bg-P1-Navy/80 lg:bg-P1-Navy" />
-              </div>
-
-              {/* Email */}
-              <div className="w-full flex flex-col gap-1.5 lg:gap-10">
-                <div className="text-P1-Navy text-[10px] lg:text-base font-normal font-inter leading-6">Email</div>
-                <div className="w-full h-[1px] bg-P1-Navy/80 lg:bg-P1-Navy" />
-              </div>
-
-              {/* Message */}
-              <div className="w-full flex flex-col gap-1.5 lg:gap-10">
-                <div className="text-P1-Navy text-[10px] lg:text-base font-normal font-inter leading-6">Message</div>
-                <div className="flex flex-col gap-1.5 lg:gap-4">
-                  <div className="text-neutral-400 text-[8px] lg:text-base font-light font-inter leading-6">Type your message here..</div>
-                  <div className="w-full h-[1px] bg-P1-Navy/80 lg:bg-P1-Navy" />
-                </div>
-              </div>
-
-              {/* Submit Button */}
-              <div className="w-24 lg:w-40 h-8 lg:h-12 bg-P1-Navy rounded-[100px] flex justify-center items-center gap-1.5 lg:gap-2 cursor-pointer hover:opacity-90 transition-opacity group mt-2 lg:mt-4">
-                <span className="text-center text-white text-[10px] lg:text-lg font-semibold font-inter">Submit</span>
-                <svg width="12" height="12" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-3 h-3 lg:w-4 lg:h-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1">
-                  <path d="M1.5 16.5L16.5 1.5M16.5 1.5H5.25M16.5 1.5V12.75" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                </svg>
-              </div>
-
+            {/* Contact Form (GHL: "Homepage - Contact Us") */}
+            <div className="w-full lg:max-w-[580px]">
+              <iframe
+                src="https://api.leadconnectorhq.com/widget/form/pSIJZoYOoM2ISHNZNzAC"
+                style={{ width: '100%', height: '100%', minHeight: '861px', border: 'none', borderRadius: '0px' }}
+                id="inline-pSIJZoYOoM2ISHNZNzAC"
+                data-layout="{'id':'INLINE'}"
+                data-trigger-type="alwaysShow"
+                data-trigger-value=""
+                data-activation-type="alwaysActivated"
+                data-activation-value=""
+                data-deactivation-type="neverDeactivate"
+                data-deactivation-value=""
+                data-form-name="Homepage - Contact Us"
+                data-height="861"
+                data-layout-iframe-id="inline-pSIJZoYOoM2ISHNZNzAC"
+                data-form-id="pSIJZoYOoM2ISHNZNzAC"
+                data-cookie-consent="true"
+                data-cookie-consent-provider="auto"
+                title="Homepage - Contact Us"
+              />
+              <Script src="https://link.msgsndr.com/js/form_embed.js" strategy="lazyOnload" />
             </div>
 
           </div>
