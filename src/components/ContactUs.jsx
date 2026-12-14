@@ -9,7 +9,7 @@ const ContactUs = () => {
       id="contact-form"
       className="w-full bg-neutral-100 flex justify-center pt-14 pb-16 lg:pt-20 lg:pb-24 px-6 lg:px-10"
     >
-      <div className="w-full max-w-[1360px] flex flex-col justify-between items-center lg:items-start lg:gap-10">
+     <div className="w-full max-w-[1360px] flex flex-col lg:flex-row justify-between items-center lg:items-start gap-10">
         {/* Contact Info */}
         <div className="w-full lg:max-w-[400px] flex flex-col justify-start items-center lg:items-start gap-6 lg:gap-9">
           <div className="flex flex-col gap-2 lg:gap-4 items-center lg:items-start">
