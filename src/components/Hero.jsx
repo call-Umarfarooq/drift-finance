@@ -1,6 +1,8 @@
 import React from 'react';
 import Header from './Header';
 import Link from 'next/link';
+import VideoEmbed from './VideoEmbed';
+import { HERO_VIDEO_URL, HERO_VIDEO_TITLE, HERO_VIDEO_POSTER, HERO_VIDEO_ORIENTATION, HERO_CTA_LABEL, HERO_CTA_URL } from '@/data/heroVideo';
 
 const Hero = () => {
   return (
@@ -80,13 +82,49 @@ const Hero = () => {
             </div>
           </div>
           
-          {/* ── Right Image ── */}
+          {/* ── Right: Video (falls back to the original image if HERO_VIDEO_URL is empty) ── */}
           <div className="w-full lg:w-1/2 flex justify-center lg:justify-end z-10">
-            <img
-              className="w-full max-w-[372px] lg:max-w-[670px] h-auto object-cover rounded-3xl shadow-lg"
-              src="/assets/hero-right-side.png"
-              alt=" getting keys to their new home"
-            />
+            {HERO_VIDEO_URL ? (
+              // Navy panel the same size as the original image; the video sits centered inside it
+              <div className="relative w-full max-w-[372px] lg:max-w-[670px]">
+                <div className="w-full h-[560px] lg:h-[612px] rounded-3xl shadow-lg overflow-hidden bg-P1-Navy">
+                  <VideoEmbed
+                    url={HERO_VIDEO_URL}
+                    title={HERO_VIDEO_TITLE}
+                    poster={HERO_VIDEO_POSTER || undefined}
+                    orientation={HERO_VIDEO_ORIENTATION}
+                    fill
+                  />
+                </div>
+
+                {/* Floating Apply Now button, overlapping the bottom-right corner of the video */}
+                {HERO_CTA_URL && (
+                  <div className="absolute z-20 bottom-6 -right-3 lg:bottom-10 lg:-right-6">
+                    {/* Ripple rings behind the button (hidden for visitors who prefer reduced motion) */}
+                    <span aria-hidden="true" className="absolute inset-0 rounded-2xl lg:rounded-[20px] bg-P2-Gold motion-reduce:hidden animate-[heroRipple_2.4s_ease-out_infinite]" />
+                    <span aria-hidden="true" className="absolute inset-0 rounded-2xl lg:rounded-[20px] bg-P2-Gold motion-reduce:hidden animate-[heroRipple_2.4s_ease-out_1.2s_infinite]" />
+
+                  <a
+                    href={HERO_CTA_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="relative px-6 lg:px-8 py-3 lg:py-4 bg-P2-Gold rounded-2xl lg:rounded-[20px] shadow-xl flex items-center gap-2 hover:brightness-110 hover:-translate-y-0.5 transition-all group"
+                  >
+                    <span className="text-white text-sm lg:text-lg font-semibold font-inter leading-6">{HERO_CTA_LABEL}</span>
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" className="w-3 h-3 lg:w-4 lg:h-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" aria-hidden="true">
+                      <path d="M1 11L11 1M11 1H3.5M11 1V8.5" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </a>
+                  </div>
+                )}
+              </div>
+            ) : (
+              <img
+                className="w-full max-w-[372px] lg:max-w-[670px] h-auto object-cover rounded-3xl shadow-lg"
+                src="/assets/hero-right-side.png"
+                alt=" getting keys to their new home"
+              />
+            )}
           </div>
 
         </div>
